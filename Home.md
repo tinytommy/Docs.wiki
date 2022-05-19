@@ -1,5 +1,3 @@
 Table of Contents
 
-CV-CUE Guide
-
-AVA Sensor Guide
+[AVA-Sensor-Guide](https://github.com/tinytommy/Docs/wiki/AVA-Sensor-Guide)
